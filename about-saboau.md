@@ -12,4 +12,4 @@ Sabotaged Among Us Modding, also known as SabotagedAU, Sabotaged AU Modding, or 
 Eventually, Glitch and Washed were invited to join the organization to work on MiraModule.
 
 Early April 2026, after concerns were raised with Ninja's conduct within the Mira community, the team decided to develop MiraModule under a new GitHub organization, which would later be named Sabotaged Among Us Modding (SaboAU).
-Ninja has since been welcomed back as a contributor for our projects after relations between him and the team reverted to their pre-drama levels.
+Ninja has since been welcomed back as a contributor after relations between him and the community were healed.
