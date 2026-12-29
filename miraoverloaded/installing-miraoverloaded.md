@@ -10,6 +10,21 @@ permalink: /miraoverloaded/installing-miraoverloaded/
 {: .note }
 > This guide assumes you have already downloaded the [MiraOverloaded DLL](https://github.com/SabotagedAU/MiraOverloaded/releases). If you are having trouble downloading the DLL, join our [Discord](https://discord.saboau.org) for support.
 
+## Best Method: Starlight PC (Windows & Linux)
+{: .note }
+> You must already have Among Us installed on a platform such as Steam or Epic
+
+Starlight PC is a mod manager/launcher from the [All Of Us Mods](https://github.com/All-Of-Us-Mods) team, and works on Windows and Linux natively. It is made by the same team that made [MiraAPI](https://github.com/All-Of-Us-Mods/MiraAPI) and the [Android Starlight](https://play.google.com/store/apps/details?id=dev.allofus.starlight&hl=en_US) app.
+
+Note that manual install methods are still listed below, however this is generally the best way to install Among Us mods.
+
+1. Install [Starlight PC](https://github.com/All-Of-Us-Mods/Starlight-PC) from the [Releases page](https://github.com/All-Of-Us-Mods/Starlight-PC/releases/latest)
+2. Install the app, and open the `Library` tab. Create a new profile for MiraOverloaded
+3. Install **Town Of Us: Mira** from the `Explore` page in the Starlight app, making sure it installs into the new profile
+4. In the new profile, click `Add DLL` and find the MiraOverloaded DLL you should have already downloaded
+5. Launch the profile and verify that the **Sabotaged Among Us Modding** logo shows up on the loading screen. If it doesn't, join our [Discord](https://discord.saboau.org) for support.
+
+
 ## Steam
 1. Right-click Among Us in your steam library.
 2. Click `Manage` > `Browse Local Files`
@@ -46,6 +61,7 @@ permalink: /miraoverloaded/installing-miraoverloaded/
 3. Once inside of your TOU install, navigate to `BepInEx` > `Plugins`. You should see your mod files, including Mira itself, and various bundles.
 4. Move `MiraOverloaded.dll` into this folder.
 5. Relaunch the game and verify that the **Sabotaged Among Us Modding** logo shows up on the loading screen. If it doesn't, join our [Discord](https://discord.saboau.org) for support.
+
 ## Android
 MiraOverloaded is not available on [Starlight](https://allofus.dev/starlight/) which is currently the only mod launcher for Android devices. Support for Starlight is planned eventually.
 
@@ -53,4 +69,9 @@ MiraOverloaded is not available on [Starlight](https://allofus.dev/starlight/) w
 Neither of these platforms are supported by [Town of Us: Mira](https://github.com/AU-Avengers/TOU-Mira) and therefore are not supported by MiraOverloaded.
 
 ## Linux/MacOS
-There are various ways to get mods on both of these platforms. join the [Town Of Us Discord Server](https://discord.com/invite/town-of-us) and look for the channel labeled [`#🌎│mira-information`](https://discord.com/channels/890249154402586734/1377177841967566949) to find both more detailed install guides for Mira, and also general install guides for Linux and MacOS.
+There are various ways to get mods on both of these platforms. 
+1. Join the [Town Of Us Discord Server](https://discord.com/invite/town-of-us) and look for the channel labeled [`#🌎│mira-information`](https://discord.com/channels/890249154402586734/1377177841967566949). Use the guides here to install the base mod.
+2. After you are done installing, navigate inside of your TOU install. 
+3. From here, navigate to `BepInEx` > `Plugins`. You should see your mod files, including Mira itself, and various bundles.
+4. Move `MiraOverloaded.dll` into this folder.
+5. Launch the game and verify that the **Sabotaged Among Us Modding** logo shows up on the loading screen. If it doesn't, join our [Discord](https://discord.saboau.org) for support.

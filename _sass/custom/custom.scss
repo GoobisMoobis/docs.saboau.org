@@ -47,3 +47,18 @@ blockquote.note-title {
     color: $purple-100;
   }
 }
+
+// Linked words in Mermaid mindmaps (see _includes/mindmap_links.html)
+.mindmap-link {
+  cursor: pointer;
+
+  text {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  &:hover,
+  &:focus-visible {
+    filter: brightness(1.2);
+  }
+}

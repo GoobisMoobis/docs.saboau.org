@@ -9,6 +9,7 @@ permalink: /miraoverloaded/roles-modifiers/
 ```mermaid
 mindmap
   root((Features))
+  :::/miraoverloaded/
     Roles
       Crewmate
         Afterlife

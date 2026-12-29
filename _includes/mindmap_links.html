@@ -1,0 +1,32 @@
+{% comment %}
+Makes the words in Mermaid mindmaps clickable. Mermaid has no link support for mindmaps, but it does
+let a node have a class, written as ":::name" on the line below it. If that name is a link, this script
+turns the node into a real link once Mermaid has drawn the chart:
+{% endcomment %}
+
+<script>
+  (function () {
+    var siteRoot = '{{ "/" | relative_url }}'.replace(/\/+$/, '');
+
+    function addLinks(chart) {
+      chart.querySelectorAll('.mindmap-node').forEach(function (node) {
+        var link = Array.from(node.classList).find(function (name) {
+          return /^(\/|#|https?:\/\/)/.test(name);
+        });
+        if (!link || node.querySelector('a')) return;
+
+        var a = document.createElementNS('http://www.w3.org/2000/svg', 'a');
+        a.setAttribute('href', link.charAt(0) === '/' ? siteRoot + link : link);
+        a.setAttribute('class', 'mindmap-link');
+        while (node.firstChild) a.appendChild(node.firstChild);
+        node.appendChild(a);
+      });
+    }
+
+    /* Mermaid draws its charts at different times depending on the version, so wait for each one to appear. */
+    document.querySelectorAll('.language-mermaid').forEach(function (chart) {
+      new MutationObserver(function () { addLinks(chart); }).observe(chart, { childList: true, subtree: true });
+      addLinks(chart);
+    });
+  })();
+</script>
