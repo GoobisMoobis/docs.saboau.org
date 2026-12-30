@@ -35,7 +35,9 @@ mindmap
         Power
         Support
     Modifiers
+    :::/miraoverloaded/roles-modifiers/modifiers/
       Alliances
+      :::/miraoverloaded/roles-modifiers/modifiers/alliance/
       Crewmate
       Neutral
       Impostor
