@@ -11,10 +11,11 @@ permalink: /miraoverloaded/installing-miraoverloaded/
 > This guide assumes you have already downloaded the [MiraOverloaded DLL](https://github.com/SabotagedAU/MiraOverloaded/releases). If you are having trouble downloading the DLL, join our [Discord](https://discord.saboau.org) for support.
 
 ## Best Method: Starlight PC (Windows & Linux)
+
 {: .note }
 > You must already have Among Us installed on a platform such as Steam or Epic
 
-Starlight PC is a mod manager/launcher from the [All Of Us Mods](https://github.com/All-Of-Us-Mods) team, and works on Windows and Linux natively. It is made by the same team that made [MiraAPI](https://github.com/All-Of-Us-Mods/MiraAPI) and the [Android Starlight](https://play.google.com/store/apps/details?id=dev.allofus.starlight&hl=en_US) app.
+Starlight PC is a mod manager/launcher from the [All Of Us Mods](https://github.com/All-Of-Us-Mods) team, and it works on Windows and Linux natively. It is made by the same team that made [MiraAPI](https://github.com/All-Of-Us-Mods/MiraAPI) and the [Android Starlight](https://play.google.com/store/apps/details?id=dev.allofus.starlight&hl=en_US) app.
 
 Note that manual install methods are still listed below, however this is generally the best way to install Among Us mods.
 
@@ -35,6 +36,7 @@ Note that manual install methods are still listed below, however this is general
 7. Relaunch the game and verify that the **Sabotaged Among Us Modding** logo shows up on the loading screen. If it doesn't, join our [Discord](https://discord.saboau.org) for support.
 
 ## Epic Games
+
 {: .warning }
 > Make sure that you have not only installed [Town of Us: Mira](https://github.com/AU-Avengers/TOU-Mira), but also [EpicGamesStarter](https://github.com/whichtwix/EpicGamesStarter/releases/tag/1.1.0).
 > Verify that it works and that you can launch base TOU Mira.

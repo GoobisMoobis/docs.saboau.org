@@ -31,7 +31,7 @@ The **Awaken** ability unleashes a roar that wakes the dormant minds, turning th
 If the **Hive Mind**{: .hivemind } dies for any reason before using the **Awaken** ability, the hive is never created, and the dormant minds stay **Crewmates**{: .crewmate }. The starting player will let out one last desperate roar that can be heard by anyone with line of sight; however this roar isn't strong enough to awaken the hive.
 
 {: .note }
-> By default, dormant minds don't know what they are. The **Hive Mind**{: .hivemind }, by default, sees their names in **gold**{: .hivemind } similar to how **Impostors**{: .impostor } see their teammates in **red**{: .impostor }.
+> Dormant minds don't know what they are. The **Hive Mind**{: .hivemind } sees their names in **gold**{: .hivemind } similar to how **Impostors**{: .impostor } see their teammates in **red**{: .impostor }.
 
 ### Once Awakened
 The **Hive**{: .hivemind } must collaborate and conceal their kills, whilst trying to keep themselves alive too.
@@ -65,10 +65,8 @@ A weakened **Hive Mind**{: .hivemind } moves slower and sees in greyscale for a 
 | Hive Mind Has Assassin Ability | Members can guess roles in meetings. | On | On / Off |
 | Connected Minds | How many dormant minds there are. Players with an alliance modifier, such as Lovers, are never picked. | 2 | 1 - 4 |
 | Awakening Window | Time to use **Awaken** before death occurs. | 30s | 5 - 120s |
-| Dormant Minds Know They Are Dormant | Dormant minds are told what they are, and can use the hive's chat. | Off | On / Off |
-| Hive Mind Members Know Each Other | Members see each other's names in gold and can't kill each other. When off, they are anonymous in chat and messages. | On | On / Off |
 | Hive Mind Members Know Victims And Locations | Messages say who died and where. When off, a kill only shows who did it, and a death only shows that a member died. | On | On / Off |
 | Hive Is Also Weakened After Kills | Every kill weakens the whole hive. | On | On / Off |
-| Slowdown While Weakened | How much slower weakened members move. | 0.3x | 0 - 0.9x |
+| Slowdown While Weakened | How much slower weakened members move. | 0.3x | 0.1 - 0.9x |
 | Greyscale Screen While Weakened | Weakened members see in greyscale. | On | On / Off |
-| Weakened Duration | How long it lasts. 0 turns it off. | 7.5s | 0 - 30s |
+| Weakened Duration | How long it lasts. | 7.5s | 1 - 30s |
