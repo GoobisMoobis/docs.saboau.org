@@ -1,0 +1,19 @@
+---
+title: Impostor Roles
+parent: "Roles & Modifiers"
+grand_parent: MiraOverloaded
+permalink: /miraoverloaded/roles-modifiers/impostor/
+has_toc: false
+---
+
+# Impostor Roles
+**Impostors**{: .impostor } are the main antagonists of Among Us. They win the game by eliminating all **Crewmates**{: .crewmate }, or by using an ability such as **Sabotage**
+
+```mermaid
+mindmap
+  root((Alignments))
+    Concealing
+    Killing
+    Power
+    Support
+```

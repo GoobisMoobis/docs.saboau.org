@@ -3,6 +3,7 @@ title: "Roles & Modifiers"
 has_children: true
 parent: MiraOverloaded
 permalink: /miraoverloaded/roles-modifiers/
+has_toc: false
 ---
 
 # Roles & Modifiers
@@ -12,6 +13,7 @@ mindmap
   :::/miraoverloaded/
     Roles
       Crewmate
+      :::/miraoverloaded/roles-modifiers/crewmate/
         Afterlife
         Investigative
         Killing
@@ -19,12 +21,15 @@ mindmap
         Protective
         Support
       Neutral
+      :::/miraoverloaded/roles-modifiers/neutral/
         Afterlife
         Benign
         Evil
         Killing
+        :::/miraoverloaded/roles-modifiers/neutral/killing/
         Outlier
       Impostor
+      :::/miraoverloaded/roles-modifiers/impostor/
         Concealing
         Killing
         Power
