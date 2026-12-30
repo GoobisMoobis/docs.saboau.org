@@ -30,6 +30,11 @@ TownOfHost_Y by Yumenopai
   License: GPL-3.0
   Used for: the original version of that news screen
 
+Synthesized explosion by qubodup
+  Source:  https://opengameart.org/content/synthesized-explosion
+  License: CC0 1.0 (public domain)
+  Used for: the Sentinel's explosion sound (changed for this mod)
+
 2. Mods MiraOverloaded needs, and what those mods use
 
 Town of Us Mira
