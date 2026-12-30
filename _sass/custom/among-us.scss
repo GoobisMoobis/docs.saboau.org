@@ -1,0 +1,35 @@
+$among-us-colors: (
+  crewmate: #66ffff,
+  neutral: #999999,
+  impostor: #ff0000,
+  hivemind: rgb(221, 178, 68),
+);
+
+@font-face {
+  font-family: "Liberation Sans Among Us";
+  src: url("../fonts/LiberationSans-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@each $name, $color in $among-us-colors {
+  .#{$name} {
+    color: $color;
+    font-family: "Liberation Sans Among Us", "Liberation Sans", Arial, sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    -webkit-text-stroke: max(2px, 0.1em) #000;
+    paint-order: stroke fill;
+  }
+}
+
+.role-icon {
+  float: left;
+  height: 5rem;
+  margin-right: $sp-4;
+}
+
+.ability-icon {
+  width: 3.5rem;
+  max-width: none;
+}

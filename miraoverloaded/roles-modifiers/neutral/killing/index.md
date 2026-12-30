@@ -1,0 +1,9 @@
+---
+title: Neutral Killing
+parent: "Neutral Roles"
+grand_parent: "Roles & Modifiers"
+permalink: /miraoverloaded/roles-modifiers/neutral/killing/
+---
+
+# Neutral Killing
+A **Neutral Killing**{: .neutral } role is one whose objective is usually to be the last role/team standing, often by using abilities that kill other players.
