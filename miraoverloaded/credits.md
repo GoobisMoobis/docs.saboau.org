@@ -14,7 +14,7 @@ permalink: /miraoverloaded/credits/
 
 ## Art
 - [Atlas](https://discord.com/users/1220041311323684955) (Aster/Asterisk): Lead artist
-- [Atony](https://github.com/AtonyGit): Agent and Loner modifier icons, from the [public Town of Us Mira asset folder](https://drive.google.com/drive/folders/1dipaLRMNV4iWz4DzH4UEL8dPgNRkr4S5). The Double Agent icon is a recolored version of the Agent icon.
+- [Atony](https://github.com/AtonyGit): Agent and Loner modifier icons and the Sentinel's Explode button, from the [public Town of Us Mira asset folder](https://drive.google.com/drive/folders/1dipaLRMNV4iWz4DzH4UEL8dPgNRkr4S5). The Double Agent and Explosive icons are recolored versions of the Agent and Martyrdom icons.
 
 ## Code from other mods
 - [Chaos Tokens](https://github.com/xChipseq/ChaosTokens) by Chipseq: the Chaos Tokens modifier. The SaboAU team would like to thank Chipseq for his permission to use his mod inside of ours

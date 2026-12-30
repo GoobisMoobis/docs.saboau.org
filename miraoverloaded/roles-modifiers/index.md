@@ -31,8 +31,10 @@ mindmap
       Impostor
       :::/miraoverloaded/roles-modifiers/impostor/
         Concealing
+        :::/miraoverloaded/roles-modifiers/impostor/concealing/
         Killing
         Power
+        :::/miraoverloaded/roles-modifiers/impostor/power/
         Support
     Modifiers
     :::/miraoverloaded/roles-modifiers/modifiers/
@@ -41,5 +43,7 @@ mindmap
       Crewmate
       Neutral
       Impostor
+      :::/miraoverloaded/roles-modifiers/modifiers/impostor/
       Universal
+      :::/miraoverloaded/roles-modifiers/modifiers/universal/
 ```

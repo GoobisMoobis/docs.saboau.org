@@ -16,5 +16,7 @@ mindmap
     Crewmate
     Neutral
     Impostor
+    :::/miraoverloaded/roles-modifiers/modifiers/impostor/
     Universal
+    :::/miraoverloaded/roles-modifiers/modifiers/universal/
 ```

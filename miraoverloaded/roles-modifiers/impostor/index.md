@@ -13,7 +13,9 @@ has_toc: false
 mindmap
   root((Alignments))
     Concealing
+    :::/miraoverloaded/roles-modifiers/impostor/concealing/
     Killing
     Power
+    :::/miraoverloaded/roles-modifiers/impostor/power/
     Support
 ```
