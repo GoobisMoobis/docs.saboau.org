@@ -7,7 +7,7 @@ $among-us-colors: (
   doubleagent: rgb(201, 92, 122),
   abyss: rgb(150, 110, 215),
   sentinel: rgb(143, 162, 141),
-  fakepostor: rgb(170, 170, 170),
+  fakepostor: (rgb(170, 170, 170), rgb(210, 58, 88)),
   eraser: rgb(200, 60, 60),
   ninja: rgb(255, 255, 255),
   loner: rgb(255, 25, 25),
@@ -25,12 +25,19 @@ $among-us-colors: (
 
 @each $name, $color in $among-us-colors {
   .#{$name} {
-    color: $color;
+    color: nth($color, 1);
     font-family: "Liberation Sans Among Us", "Liberation Sans", Arial, sans-serif;
     font-weight: 700;
     letter-spacing: 0.02em;
     -webkit-text-stroke: max(2px, 0.1em) #000;
     paint-order: stroke fill;
+
+    @if length($color) > 1 {
+      em {
+        color: nth($color, 2);
+        font-style: normal;
+      }
+    }
   }
 }
 
