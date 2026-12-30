@@ -69,6 +69,10 @@ Il2CppInteropGcFix
   Source:  https://github.com/AU-Avengers/Il2CppInteropGcFix
   License: LGPL-3.0
 
+Perfect Comms (optional)
+  Source:  https://github.com/artriy/Perfect-Comms
+  License: LGPL-2.1
+
 3. BepInEx (mod loader)
 
 BepInEx
