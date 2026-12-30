@@ -1,0 +1,14 @@
+{%- comment -%}
+  Customizes tab icons based on if you're on the MiraOverloaded wiki or general SaboAU wiki
+{%- endcomment -%}
+{%- if page.url contains '/miraoverloaded/' %}
+<link rel="icon" href="{{ '/assets/favicon-miraoverloaded.ico' | relative_url }}" type="image/x-icon" sizes="16x16 32x32 48x48">
+<link rel="icon" href="{{ '/assets/icon-miraoverloaded-192.png' | relative_url }}" type="image/png" sizes="192x192">
+<link rel="icon" href="{{ '/assets/icon-miraoverloaded-512.png' | relative_url }}" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon-miraoverloaded.png' | relative_url }}" sizes="180x180">
+{%- else %}
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}" type="image/x-icon" sizes="16x16 32x32 48x48">
+<link rel="icon" href="{{ '/assets/icon-192.png' | relative_url }}" type="image/png" sizes="192x192">
+<link rel="icon" href="{{ '/assets/icon-512.png' | relative_url }}" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}" sizes="180x180">
+{%- endif %}

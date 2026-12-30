@@ -20,3 +20,12 @@ h4, h5, h6, .text-delta, .text-epsilon, .text-zeta {
     letter-spacing: normal;
     font-weight: 500;
 }
+
+$nav-width: 18rem;
+$nav-width-md: 17rem;
+$media-queries: map-merge(
+  $media-queries,
+  (
+    lg: $content-width + $nav-width,
+  )
+);

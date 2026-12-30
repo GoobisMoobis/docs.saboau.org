@@ -1,7 +1,12 @@
 {%- comment -%}
-  Replaces the theme's title so it shows the Sabo AU logo
+  Replaces the title of this theme which by default can only show an image OR text, not both.
+  The theme also doesn't allow dynamic titles which I personally really like for the MiraOverloaded section of the wiki
 {%- endcomment -%}
 <span class="site-brand">
+  {%- if page.url contains '/miraoverloaded/' %}
+  <img class="site-brand-logo site-brand-banner" src="{{ '/assets/logo-miraoverloaded.png' | relative_url }}" alt="MiraOverloaded" width="720" height="203">
+  {%- else %}
   <img class="site-brand-logo" src="{{ '/assets/logo.png' | relative_url }}" alt="SaboAU" width="720" height="354">
+  {%- endif %}
   <span class="site-brand-text">Documentation</span>
 </span>
