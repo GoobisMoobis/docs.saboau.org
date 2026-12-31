@@ -124,3 +124,44 @@ blockquote.note-title {
     content: url("../logo-light.png");
   }
 }
+
+.category-heading img {
+  display: block;
+  width: 20rem;
+  height: auto;
+  margin: 0 auto;
+}
+
+.wiki-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: $sp-4;
+  max-width: 36rem;
+  margin: $sp-4 auto $sp-6;
+}
+
+.wiki-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: $sp-4;
+  padding: $sp-4 $sp-5;
+  color: $body-heading-color;
+  font-size: 1.25rem;
+  line-height: 1.2;
+  text-decoration: none;
+  background-color: $base-button-color;
+  border: $border $border-color;
+  border-radius: $border-radius;
+  transition: border-color 0.15s;
+
+  img {
+    width: 4.5rem;
+    height: auto;
+  }
+
+  &:hover,
+  &:focus-visible {
+    border-color: $link-color;
+  }
+}

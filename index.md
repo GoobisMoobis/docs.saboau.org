@@ -5,8 +5,21 @@ nav_order: 0
 ---
 
 # Welcome to the **SaboAU** wiki!
-Looking for the MiraOverloaded wiki? [Start here!]({{ '/miraoverloaded/' | relative_url }})
+{: .text-center }
 
-Looking for install instructions for MiraOverloaded? [Read this!]({{ '/miraoverloaded/installing-miraoverloaded/' | relative_url }})
+## ![Town of Us: MiraOverloaded]({{ '/assets/logo-miraoverloaded.png' | relative_url }}){: width="720" height="203" }
+{: #miraoverloaded .category-heading }
+
+<div class="wiki-buttons">
+  <a class="wiki-button" href="{{ '/miraoverloaded/' | relative_url }}">
+    <img src="{{ '/assets/icon-wiki.svg' | relative_url }}" alt="" width="72" height="72">
+    <strong>Wiki</strong>
+  </a>
+  <a class="wiki-button" href="{{ '/miraoverloaded/installing-miraoverloaded/' | relative_url }}">
+    <img src="{{ '/assets/icon-miraoverloaded-192.png' | relative_url }}" alt="" width="192" height="192">
+    <strong>Install guide</strong>
+  </a>
+</div>
 
 If you'd like to learn a little more about the people behind MiraOverloaded, you can read [About SaboAU]({{ '/about-saboau/' | relative_url }})
+{: .text-center }
