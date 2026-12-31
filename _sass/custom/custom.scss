@@ -165,3 +165,31 @@ blockquote.note-title {
     border-color: $link-color;
   }
 }
+
+.color-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  gap: $sp-4;
+  margin: $sp-4 0 $sp-6;
+
+  figure {
+    margin: 0;
+    padding: $sp-3;
+    text-align: center;
+    background-color: $base-button-color;
+    border: $border $border-color;
+    border-radius: $border-radius;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  figcaption {
+    margin-top: $sp-2;
+    color: $body-heading-color;
+    font-weight: 500;
+  }
+}

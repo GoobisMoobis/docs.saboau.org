@@ -23,7 +23,7 @@ Although mods like REM aren't used as much nowadays, these principles have guide
 See [Installing MiraOverloaded]({{ '/miraoverloaded/installing-miraoverloaded/' | relative_url }})
 
 ## What does MiraOverloaded add?
-See [Roles & Modifiers]({{ '/miraoverloaded/roles-modifiers/' | relative_url }})
+See [Roles & Modifiers]({{ '/miraoverloaded/roles-modifiers/' | relative_url }}) and [Player Colors]({{ '/miraoverloaded/player-colors/' | relative_url }})
 
 [^1]: Originally called MiraModule; See [History of MiraOverloaded]({{ '/miraoverloaded/history-of-miraoverloaded/' | relative_url }})
 
