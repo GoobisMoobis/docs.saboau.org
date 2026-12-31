@@ -118,3 +118,9 @@ blockquote.note-title {
     font-size: 1.25rem;
   }
 }
+
+@if $color-scheme == light {
+  .site-brand-logo:not(.site-brand-banner) {
+    content: url("../logo-light.png");
+  }
+}

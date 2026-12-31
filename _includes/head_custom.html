@@ -12,3 +12,12 @@
 <link rel="icon" href="{{ '/assets/icon-512.png' | relative_url }}" type="image/png" sizes="512x512">
 <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}" sizes="180x180">
 {%- endif %}
+{%- comment -%}
+  Applies the saved theme before the page is drawn, so changing pages doesn't flash the default theme
+{%- endcomment -%}
+<script>
+  (() => {
+    const savedTheme = localStorage.getItem("jtd-theme");
+    if (savedTheme) jtd.setTheme(savedTheme);
+  })();
+</script>
