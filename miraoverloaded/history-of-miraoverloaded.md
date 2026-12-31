@@ -15,7 +15,7 @@ The project was the second project of Ninja AU Modding (see [About SaboAU]({{ '/
 
 ## Early Development
 
-> "The issue with MiraOverloaded is it takes a long time to implement even a single role to the caliber I want it implemented."
+> _"The issue with MiraOverloaded is it takes a long time to implement even a single role to the caliber I want it implemented."_
 
 Originally, Ninja and Goober had ideas for 59 roles in total, and the plan was for all of them to be in the first release. It was quickly realized that wasn't a possibility.
 

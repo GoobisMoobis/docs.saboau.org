@@ -65,7 +65,7 @@ callouts:
     color: blue
   tip:
     title: Tip
-    color: green
+    color: lime
   hint:
     title: Hint
     color: green

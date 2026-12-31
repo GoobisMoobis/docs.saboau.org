@@ -30,6 +30,11 @@ TownOfHost_Y by Yumenopai
   License: GPL-3.0
   Used for: the original version of that news screen
 
+Launchpad Reloaded by All Of Us Mods
+  Source:  https://github.com/All-Of-Us-Mods/LaunchpadReloaded
+  License: GPL-3.0
+  Used for: the split player colors, their code and shaders (changed for this mod)
+
 Synthesized explosion by qubodup
   Source:  https://opengameart.org/content/synthesized-explosion
   License: CC0 1.0 (public domain)

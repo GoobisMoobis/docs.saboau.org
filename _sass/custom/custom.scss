@@ -1,5 +1,15 @@
 @import "./among-us";
 
+:root {
+  @if $color-scheme == light {
+    --callout-blue: #183385;
+    --callout-lime: #4d7c0f;
+  } @else {
+    --callout-blue: #{$link-color};
+    --callout-lime: #84cc16;
+  }
+}
+
 h1,
 h2,
 h3,

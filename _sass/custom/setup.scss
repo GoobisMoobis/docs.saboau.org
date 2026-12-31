@@ -29,3 +29,9 @@ $media-queries: map-merge(
     lg: $content-width + $nav-width,
   )
 );
+
+// Callout colors: the theme uses -300 for the title and left border, and -000 for the thin border in light mode.
+// This file can't tell the themes apart, so the values that differ are set in custom.scss.
+$blue-300: var(--callout-blue);
+$lime-300: var(--callout-lime);
+$lime-000: #84cc16;
