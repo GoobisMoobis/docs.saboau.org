@@ -1,5 +1,6 @@
 ---
 title: "Roles & Modifiers"
+nav_order: 2
 description: "All the roles & modifiers that MiraOverloaded adds to Town of Us: Mira in Among Us."
 has_children: true
 parent: MiraOverloaded

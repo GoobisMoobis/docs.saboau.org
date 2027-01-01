@@ -1,5 +1,6 @@
 ---
 title: Installing MiraOverloaded
+nav_order: 1
 description: "How to install the Among Us mod MiraOverloaded with Starlight PC, or manually on Steam, Epic Games, the Microsoft Store, Itch.io and Linux."
 parent: MiraOverloaded
 permalink: /miraoverloaded/installing-miraoverloaded/
@@ -111,7 +112,7 @@ Note that manual install methods are still listed below, however this is general
 
 ### Linux/MacOS
 There are various ways to get mods on both of these platforms. 
-1. Join the [Town Of Us Discord Server](https://discord.com/invite/town-of-us) and look for the channel labeled [`#🌎│mira-information`](https://discord.com/channels/890249154402586734/1377177841967566949). Use the guides here to install the base mod.
+1. Join the [Town Of Us Discord Server](https://discord.com/invite/town-of-us) and look for the channel labeled [`#🌎│mira-information`](https://discord.com/channels/890249154402586734/1377177841967566949). Use the guides here to install the base mod. Town of Us: Mira's website now has [Linux and Mac guides](https://au-avengers.github.io/docs.toum.gg/docs/install/intro) too, if you'd rather not use Discord.
 2. After you are done installing, navigate inside of your TOU install. 
 3. From here, navigate to `BepInEx` > `Plugins`. You should see your mod files, including Mira itself, and various bundles.
 4. Move `MiraOverloaded.dll` into this folder.

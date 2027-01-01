@@ -17,7 +17,7 @@ Alignment: **Impostor Alliance**{: .impostor }
 The **Agent**{: .agent } is an **Impostor**{: .impostor } who secretly works for the **Crew**{: .crewmate }, acting as the direct inverse to the [**Crewpostor**{: .impostor }](https://au-avengers.github.io/docs.toum.gg/docs/modifiers/alliance/Crewpostor) from TOU Mira. Their **Impostor**{: .impostor } role stays the same and they retain their abilities, but due to the fact that they are undercover they have no knowledge on who the other **Impostors**{: .impostor } are. The other **Impostors**{: .impostor } see them as just another teammate.
 
 {: .note }
-> **Agents**{: .agent } are turned off by default. To add them to a game, the host has to manually change the amount of them ingame in the settings.
+> **Agents**{: .agent } are turned off by default. To add them to a game, the host has to manually change the amount of them in-game in the settings.
 
 ## Objective
 The objective of the **Agent**{: .agent } is a 180 flip from a regular **Impostor's**{: .impostor }. Agents win with the **Crewmates**{: .crewmate }, dead or alive, and actually lose if the **Impostors**{: .impostor } win.
@@ -39,7 +39,7 @@ The **Agent**{: .agent } can use their **Inquire** ability on nearby players to 
 They can also read and write in the **Impostor**{: .impostor } chat during meetings, however they still will not be given any information about the other **Impostors**{: .impostor } that may initiate conversation with them.
 
 {: .note }
-> Other **Agents**{: .agent } show up as **Impostors**{: .impostor } when inquired. This will rarely every come up in real games, however.
+> Other **Agents**{: .agent } show up as **Impostors**{: .impostor } when inquired. This will rarely ever come up in real games, however.
 
 ### Being Hunted
 During meetings, **Impostors**{: .impostor } can guess each other as the **Agent**{: .agent }, even if one isn't present in the current game and the regular assassin ability is turned off.

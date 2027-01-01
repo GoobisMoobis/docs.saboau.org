@@ -1,5 +1,6 @@
 ---
 title: Troubleshooting
+nav_order: 5
 description: "Fix common problems that occur while installing MiraOverloaded for Among Us."
 parent: MiraOverloaded
 permalink: /miraoverloaded/troubleshooting/
@@ -38,7 +39,7 @@ permalink: /miraoverloaded/troubleshooting/
 > Logs contain folder paths, which may include your username.
 
 ### The game's own log
-Among Us also creates it's own log, which can be useful in the event of a game crash to figure out what went wrong. It is named `Player.log`, and the one from the previous launch is named `Player-prev.log`.
+Among Us also creates its own log, which can be useful in the event of a game crash to figure out what went wrong. It is named `Player.log`, and the one from the previous launch is named `Player-prev.log`.
 
 | System | Folder |
 | --- | --- |
@@ -81,7 +82,7 @@ This means that MiraOverloaded didn't load. Start with [your log](#finding-logou
 {%- endcomment -%}
 ![Mod Stamp](https://www.innersloth.com/wp-content/uploads/2022/11/ModStamp.png){: .role-icon }
 
-If you do not see this icon ingame, no mods have loaded whatsoever. This can be for a myriad of reasons; try troubleshooting your TOU Mira install first.
+If you do not see this icon in-game, no mods have loaded whatsoever. This can be for a myriad of reasons; try troubleshooting your TOU Mira install first.
 
 ## I can't join my friends
 Everyone in the lobby needs the same mods, and the same version of each one.

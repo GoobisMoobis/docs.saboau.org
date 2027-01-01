@@ -60,5 +60,5 @@ What happens to **Neutrals**{: .neutral } is up to the host, see the [options of
 | Erase Cooldown | Time between uses of **Erase**. | 30s | 5 - 120s |
 | Cooldown Increase Per Erase | Added to the cooldown every time **Erase** is used. | 10s | 0 - 60s |
 | Eraser Can Erase Impostors | Other **Impostors**{: .impostor } can be erased too. | Off | On / Off |
-| Eraser Can Vent | The **Eraser**{: .eraser } can use vents. | Off | On / Off |
+| Eraser Can Vent | The **Eraser**{: .eraser } can use vents. | On | On / Off |
 | Eraser Has Assassin Ability | The **Eraser**{: .eraser } can guess roles in meetings. | On | On / Off |

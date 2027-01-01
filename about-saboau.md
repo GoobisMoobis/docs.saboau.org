@@ -1,11 +1,11 @@
 ---
 title: About SaboAU
-description: "Sabotaged Among Us Modding (SaboAU) is the team behind the Among Us mod MiraOverloaded. ran by GoobisMoobis, TheGlitch13, and WashedBac."
+description: "Sabotaged Among Us Modding (SaboAU) is the team behind the Among Us mod MiraOverloaded, run by GoobisMoobis, TheGlitch13, and WashedBac."
 permalink: /about-saboau/
 ---
 
 # About SaboAU
-Sabotaged Among Us Modding, also known as SabotagedAU, Sabotaged AU Modding, or simply SaboAU, is a modding organization currently ran by [GoobisMoobis](https://github.com/GoobisMoobis) (Goober), [TheGlitch13](https://github.com/TheGlitch13) (Glitch), and [WashedBac](https://github.com/washedbac) (Washed). It was originally founded by [ninja-au](https://github.com/ninja-au) (Ninja) under the name Ninja Among Us Modding, as a way to work on [MiraModule]({{ '/miraoverloaded/history-of-miraoverloaded/' | relative_url }}) with Goober.
+Sabotaged Among Us Modding, also known as SabotagedAU, Sabotaged AU Modding, or simply SaboAU, is a modding organization currently run by [GoobisMoobis](https://github.com/GoobisMoobis) (Goober), [TheGlitch13](https://github.com/TheGlitch13) (Glitch), and [WashedBac](https://github.com/washedbac) (Washed). It was originally founded by [ninja-au](https://github.com/ninja-au) (Ninja) under the name Ninja Among Us Modding, as a way to work on [MiraModule]({{ '/miraoverloaded/history-of-miraoverloaded/' | relative_url }}) with Goober.
 
 {: .note }
 > MiraModule is no longer called MiraModule! When the name of Ninja AU Modding was changed to Sabotaged AU Modding, the name of it was changed to [MiraOverloaded]({{ '/miraoverloaded/' | relative_url }}).

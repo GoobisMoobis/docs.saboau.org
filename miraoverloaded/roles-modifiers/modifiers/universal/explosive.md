@@ -17,7 +17,7 @@ Alignment: **Universal Postmortem**
 A player with the **Explosive**{: .explosive } modifier blows up shortly after they die, killing anyone in a nearby radius to them. This can be especially dangerous if the player afflicted is something like a [Lover](https://au-avengers.github.io/docs.toum.gg/docs/modifiers/alliance/Lovers).
 
 {: .note }
-> **Explosive**{: .explosive } is turned off by default. To add it to a game, the host has to manually change the amount ingame in the settings.
+> **Explosive**{: .explosive } is turned off by default. To add it to a game, the host has to manually change the amount in-game in the settings.
 
 ## Mechanics
 

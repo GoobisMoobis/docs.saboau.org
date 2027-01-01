@@ -21,6 +21,7 @@ permalink: /miraoverloaded/credits/
 - [Chaos Tokens](https://github.com/xChipseq/ChaosTokens) by Chipseq: the Chaos Tokens modifier. The SaboAU team would like to thank Chipseq for his permission to use his mod inside of ours
 - [Town of Us Mira](https://github.com/AU-Avengers/TOU-Mira) by AU Avengers: the news screen, changed for this mod
 - [TownOfHost_Y](https://github.com/Yumenopai/TownOfHost_Y) by Yumenopai: the original version of that news screen
+- [Launchpad Reloaded](https://github.com/All-Of-Us-Mods/LaunchpadReloaded) by All Of Us Mods: the split player colors, changed for this mod
 
 ## Dependencies
 [![Town of Us Mira]({{ '/assets/toubadge.svg' | relative_url }})](https://github.com/AU-Avengers/TOU-Mira)

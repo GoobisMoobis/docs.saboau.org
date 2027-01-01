@@ -17,7 +17,7 @@ Alignment: **Impostor Passive**{: .impostor }
 The **Loner**{: .loner } is an **Impostor**{: .impostor } who has no idea who their teammates are. Unlike an [**Agent**{: .agent }]({{ '/miraoverloaded/roles-modifiers/modifiers/alliance/agent/' | relative_url }}), they are not a traitor: they keep their role and abilities, and still remain a part of the **Impostor**{: .impostor } team.
 
 {: .note }
-> **Loners**{: .loner } are turned off by default. To add them to a game, the host has to manually change the amount of them ingame in the settings.
+> **Loners**{: .loner } are turned off by default. To add them to a game, the host has to manually change the amount of them in-game in the settings.
 
 ## Objective
 The **Loner**{: .loner } wins with the **Impostors**{: .impostor }, just like any other **Impostor**{: .impostor }.

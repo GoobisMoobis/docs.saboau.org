@@ -33,7 +33,7 @@ There is no trick to the **Fake-*postor***{: .fakepostor }: they have a **Kill**
 
 *Main article: [Stripped]({{ '/miraoverloaded/roles-modifiers/modifiers/universal/stripped/' | relative_url }})*
 
-Assuming you have a good host and this role is disabled, you are still not free from it's clutches. The [Stripped]({{ '/miraoverloaded/roles-modifiers/modifiers/universal/stripped/' | relative_url }}) modifier, and any role that inflicts it such as the **Eraser**{: .eraser }, will by-default turn most **Neutrals**{: .neutral } into a **Fake-*postor***{: .fakepostor }. 
+Assuming you have a good host and this role is disabled, you are still not free from its clutches. The [Stripped]({{ '/miraoverloaded/roles-modifiers/modifiers/universal/stripped/' | relative_url }}) modifier, and any role that inflicts it such as the **Eraser**{: .eraser }, will by-default turn most **Neutrals**{: .neutral } into a **Fake-*postor***{: .fakepostor }. 
 
 ## Abilities
 

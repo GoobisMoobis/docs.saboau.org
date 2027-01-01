@@ -14,7 +14,7 @@ permalink: /miraoverloaded/roles-modifiers/neutral/killing/sentinel/
 *Eliminate those who stand in your path*\\
 Alignment: **Neutral Killing**{: .neutral }
 
-The **Sentinel**{: .sentinel } is a very destructive **Neutral Killer**{: .neutral } who can set off an explosion around themselves. This cxan take out an entire group of players at once and is similar to [Bomber](https://au-avengers.github.io/docs.toum.gg/docs/roles/impostor/killing/Bomber).
+The **Sentinel**{: .sentinel } is a very destructive **Neutral Killer**{: .neutral } who can set off an explosion around themselves. This can take out an entire group of players at once and is similar to [Bomber](https://au-avengers.github.io/docs.toum.gg/docs/roles/impostor/killing/Bomber).
 
 ## Objective
 The **Sentinel**{: .sentinel } works alone, and wins once no other killers are left and they make up at least half of the living players.

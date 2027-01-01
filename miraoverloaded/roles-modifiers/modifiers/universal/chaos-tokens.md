@@ -19,7 +19,7 @@ This modifier is based on the [Chaos Tokens](https://github.com/xChipseq/ChaosTo
 **Chaos Tokens**{: .chaostokens } let players roll for a random effect. There are various different effects that can be applied to a player who rolls, some extremely overpowered and some causing a death on the spot. Every round, a few random players are handed new tokens.
 
 {: .note }
-> **Chaos Tokens**{: .chaostokens } are turned off by default. To add them to a game, the host has to set the Chaos Token Amount to at least 1 ingame in the settings.
+> **Chaos Tokens**{: .chaostokens } are turned off by default. To add them to a game, the host has to set the Chaos Token Amount to at least 1 in-game in the settings.
 
 ## Mechanics
 
