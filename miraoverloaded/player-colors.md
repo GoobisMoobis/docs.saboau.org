@@ -1,5 +1,6 @@
 ---
 title: Player Colors
+description: "MiraOverloaded adds extra player colors to Among Us, including split colors and animated colors."
 parent: MiraOverloaded
 permalink: /miraoverloaded/player-colors/
 ---

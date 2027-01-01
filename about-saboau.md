@@ -1,5 +1,6 @@
 ---
 title: About SaboAU
+description: "Sabotaged Among Us Modding (SaboAU) is the team behind the Among Us mod MiraOverloaded. ran by GoobisMoobis, TheGlitch13, and WashedBac."
 permalink: /about-saboau/
 ---
 

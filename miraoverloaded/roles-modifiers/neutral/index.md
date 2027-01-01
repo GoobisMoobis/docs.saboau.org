@@ -1,5 +1,6 @@
 ---
 title: Neutral Roles
+description: "A Neutral role is one separate from Impostors and Crewmates alike, having their own goals which may or may not impact others."
 parent: "Roles & Modifiers"
 grand_parent: MiraOverloaded
 permalink: /miraoverloaded/roles-modifiers/neutral/

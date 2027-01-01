@@ -1,5 +1,6 @@
 ---
 title: Impostor Roles
+description: "Impostors are the main antagonists of Among Us. They win the game by eliminating all Crewmates, or by using an ability such as Sabotage."
 parent: "Roles & Modifiers"
 grand_parent: MiraOverloaded
 permalink: /miraoverloaded/roles-modifiers/impostor/

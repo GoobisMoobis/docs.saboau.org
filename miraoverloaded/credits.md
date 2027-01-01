@@ -1,5 +1,6 @@
 ---
 title: Credits
+description: "The artists, programmers, and other mod's code behind MiraOverloaded, an extension mod for Town of Us: Mira."
 parent: MiraOverloaded
 permalink: /miraoverloaded/credits/
 ---

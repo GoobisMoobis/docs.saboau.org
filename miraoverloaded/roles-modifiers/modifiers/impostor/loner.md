@@ -1,5 +1,6 @@
 ---
 title: Loner
+description: "The Loner is an Impostor who has no idea who their teammates are. They keep their role and abilities, and still remain a part of the Impostor team."
 parent: Impostor Modifiers
 grand_parent: Modifiers
 permalink: /miraoverloaded/roles-modifiers/modifiers/impostor/loner/

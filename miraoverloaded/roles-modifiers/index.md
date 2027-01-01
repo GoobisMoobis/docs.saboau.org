@@ -1,5 +1,6 @@
 ---
 title: "Roles & Modifiers"
+description: "All the roles & modifiers that MiraOverloaded adds to Town of Us: Mira in Among Us."
 has_children: true
 parent: MiraOverloaded
 permalink: /miraoverloaded/roles-modifiers/

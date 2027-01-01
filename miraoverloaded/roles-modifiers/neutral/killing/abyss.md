@@ -1,5 +1,6 @@
 ---
 title: Abyss
+description: "The Abyss is a Neutral Killer who swallows other players. The swallowed players do not die, but they vanish from the map without leaving a trace."
 parent: "Neutral Killing"
 grand_parent: Neutral Roles
 permalink: /miraoverloaded/roles-modifiers/neutral/killing/abyss/

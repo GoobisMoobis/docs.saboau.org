@@ -1,5 +1,6 @@
 ---
 title: Impostor Concealing
+description: "An Impostor Concealing role is one that helps an Impostor by deceiving other players or hiding their evil actions."
 parent: "Impostor Roles"
 grand_parent: "Roles & Modifiers"
 permalink: /miraoverloaded/roles-modifiers/impostor/concealing/

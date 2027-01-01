@@ -1,5 +1,6 @@
 ---
 title: Impostor Modifiers
+description: "An Impostor modifier is one that can only be given to Impostors."
 parent: "Modifiers"
 grand_parent: "Roles & Modifiers"
 permalink: /miraoverloaded/roles-modifiers/modifiers/impostor/

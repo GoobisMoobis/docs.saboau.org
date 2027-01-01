@@ -1,5 +1,6 @@
 ---
 title: Index
+description: "Documentation and install guides for Among Us mods by Sabotaged Among Us Modding (SaboAU), such as MiraOverloaded."
 layout: home
 nav_order: 0
 ---

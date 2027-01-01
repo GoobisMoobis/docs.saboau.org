@@ -1,5 +1,6 @@
 ---
 title: Explosive
+description: "A player with the Explosive modifier blows up shortly after they die, killing anyone in a nearby radius to them."
 parent: Universal Modifiers
 grand_parent: Modifiers
 permalink: /miraoverloaded/roles-modifiers/modifiers/universal/explosive/

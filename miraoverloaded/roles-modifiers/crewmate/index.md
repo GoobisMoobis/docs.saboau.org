@@ -1,5 +1,6 @@
 ---
 title: Crewmate Roles
+description: "Crewmates are the main faction of the game. They most commonly win by eliminating all the Impostors and harmful Neutrals, or by completing all their tasks."
 parent: "Roles & Modifiers"
 grand_parent: MiraOverloaded
 permalink: /miraoverloaded/roles-modifiers/crewmate/

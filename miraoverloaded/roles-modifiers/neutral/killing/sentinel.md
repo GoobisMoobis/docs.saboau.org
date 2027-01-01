@@ -1,5 +1,6 @@
 ---
 title: Sentinel
+description: "The Sentinel is a very destructive Neutral Killer who can set off an explosion around themselves. This can take out an entire group of players at once."
 parent: "Neutral Killing"
 grand_parent: Neutral Roles
 permalink: /miraoverloaded/roles-modifiers/neutral/killing/sentinel/

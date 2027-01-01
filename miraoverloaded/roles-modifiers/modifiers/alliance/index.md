@@ -1,5 +1,6 @@
 ---
 title: Alliance Modifiers
+description: "An Alliance modifier is one that changes a player's relationship with the rest of their faction, usually by changing who they are working for or with."
 parent: Modifiers
 grand_parent: "Roles & Modifiers"
 permalink: /miraoverloaded/roles-modifiers/modifiers/alliance/

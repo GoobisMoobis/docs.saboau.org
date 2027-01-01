@@ -1,16 +1,33 @@
 title: SaboAU Docs
 description: Documentation for the mods by Sabotaged Among Us Modding
 theme: just-the-docs
-baseurl: "/"
+url: "https://docs.saboau.org"
+baseurl: ""
 search_enabled: true
 heading_anchors: true
 color_scheme: dark
+
+plugins:
+  - jekyll-sitemap
 
 defaults:
   - scope:
       path: ""
     values:
       layout: default
+      image:
+        path: /assets/preview.jpg
+        width: 1200
+        height: 630
+        alt: SaboAU
+  - scope:
+      path: miraoverloaded
+    values:
+      image:
+        path: /assets/preview-miraoverloaded.jpg
+        width: 1200
+        height: 630
+        alt: "Town of Us: MiraOverloaded"
 
 mermaid:
   # Version of mermaid library

@@ -1,5 +1,6 @@
 ---
 title: Hive Mind
+description: "The Hive Mind is a Neutral Killer who builds another team of killers to work against both the Crew and the Impostors."
 parent: "Neutral Killing"
 grand_parent: Neutral Roles
 permalink: /miraoverloaded/roles-modifiers/neutral/killing/hive-mind/

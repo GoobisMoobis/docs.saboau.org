@@ -1,5 +1,6 @@
 ---
 title: MiraOverloaded
+description: "The official wiki of MiraOverloaded, a Town of Us: Mira extension mod for Among Us."
 has_children: true
 permalink: /miraoverloaded/
 ---

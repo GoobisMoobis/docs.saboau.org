@@ -1,5 +1,6 @@
 ---
 title: Third-Party Notices
+description: "Licenses/sources of third-party projects used by the SaboAU documentation website."
 permalink: /third-party-notices/
 search_exclude: true
 ---

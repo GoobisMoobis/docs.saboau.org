@@ -1,5 +1,6 @@
 ---
 title: Fake-postor
+description: "The Fake-postor is a Neutral Killer with no special abilities, no allies, and it acts as the \"base role\" of the Neutral faction."
 parent: "Neutral Killing"
 grand_parent: Neutral Roles
 permalink: /miraoverloaded/roles-modifiers/neutral/killing/fake-postor/

@@ -1,5 +1,6 @@
 ---
 title: History of MiraOverloaded
+description: "How MiraOverloaded (formerly MiraModule), went from an idea by Ninja to a Town of Us: Mira extension mod by Sabotaged Among Us Modding (SaboAU)."
 parent: MiraOverloaded
 permalink: /miraoverloaded/history-of-miraoverloaded/
 ---

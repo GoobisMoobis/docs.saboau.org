@@ -1,5 +1,6 @@
 ---
 title: Stripped
+description: "A Stripped player loses their abilities and becomes the most basic role that exists in their faction for the rest of the game."
 parent: Universal Modifiers
 grand_parent: Modifiers
 permalink: /miraoverloaded/roles-modifiers/modifiers/universal/stripped/

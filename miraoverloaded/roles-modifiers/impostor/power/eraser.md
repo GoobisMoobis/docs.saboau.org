@@ -1,5 +1,6 @@
 ---
 title: Eraser
+description: "The Eraser is an Impostor who erases the roles of other players for good. An erased player does not die, but their abilities can no longer be used."
 parent: "Impostor Power"
 grand_parent: Impostor Roles
 permalink: /miraoverloaded/roles-modifiers/impostor/power/eraser/

@@ -1,5 +1,6 @@
 ---
 title: Universal Modifiers
+description: "A Universal modifier is one that can be given to anyone, no matter their faction or alignment."
 parent: "Modifiers"
 grand_parent: "Roles & Modifiers"
 permalink: /miraoverloaded/roles-modifiers/modifiers/universal/

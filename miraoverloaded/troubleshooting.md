@@ -1,5 +1,6 @@
 ---
 title: Troubleshooting
+description: "Fix common problems that occur while installing MiraOverloaded for Among Us."
 parent: MiraOverloaded
 permalink: /miraoverloaded/troubleshooting/
 ---

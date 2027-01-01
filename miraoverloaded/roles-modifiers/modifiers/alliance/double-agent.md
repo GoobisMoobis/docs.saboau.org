@@ -1,5 +1,6 @@
 ---
 title: Double Agent
+description: "The Double Agent is an Agent who continues working for the Impostors. Nobody else can tell the two apart."
 parent: Alliance Modifiers
 grand_parent: Modifiers
 permalink: /miraoverloaded/roles-modifiers/modifiers/alliance/double-agent/

@@ -1,5 +1,6 @@
 ---
 title: "Modifiers"
+description: "All the modifiers in MiraOverloaded, an extension mod for Town of Us: Mira."
 has_children: true
 parent: "Roles & Modifiers"
 grand_parent: MiraOverloaded

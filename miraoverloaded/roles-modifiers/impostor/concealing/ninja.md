@@ -1,5 +1,6 @@
 ---
 title: Ninja
+description: "The Ninja is an Impostor who picks a target. At the right moment, they can teleport to their target and kill them instantly, before turning invisible."
 parent: "Impostor Concealing"
 grand_parent: Impostor Roles
 permalink: /miraoverloaded/roles-modifiers/impostor/concealing/ninja/

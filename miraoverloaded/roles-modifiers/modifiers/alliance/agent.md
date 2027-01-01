@@ -1,5 +1,6 @@
 ---
 title: Agent
+description: "The Agent is an Impostor who secretly works for the Crew. They keep their Impostor role and abilities, but don't know who the other Impostors are."
 parent: Alliance Modifiers
 grand_parent: Modifiers
 permalink: /miraoverloaded/roles-modifiers/modifiers/alliance/agent/

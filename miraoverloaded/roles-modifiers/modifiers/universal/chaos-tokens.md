@@ -1,5 +1,6 @@
 ---
 title: Chaos Tokens
+description: "Chaos Tokens let players roll for a random effect, some extremely overpowered and some causing a death on the spot."
 parent: Universal Modifiers
 grand_parent: Modifiers
 permalink: /miraoverloaded/roles-modifiers/modifiers/universal/chaos-tokens/
